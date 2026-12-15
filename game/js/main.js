@@ -181,7 +181,7 @@ window.BC = window.BC || {};
       BC.render(ctx, sim, now, {});
     } else {
       // title backdrop: idle chamber render
-      ctx.fillStyle = BC.PAL.ink; ctx.fillRect(0, 0, BC.W, BC.H);
+      BC.renderIdle(ctx);
     }
   }
 
