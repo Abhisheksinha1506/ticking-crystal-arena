@@ -8,8 +8,29 @@ A bomb is strapped to you. Rotate the chamber, grab the crystal and score before
 
 **Play it:** https://ticking-crystal-arena.vercel.app
 
-
 ![ticking-crystal-arena Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
+        UI["render.js, sim.js"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["paintHall, cog, hall, paintPlate"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Express"]
+        Audit["[AUDIT] Browser localStorage state (client-only)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## The game
 
