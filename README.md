@@ -8,6 +8,9 @@ A bomb is strapped to you. Rotate the chamber, grab the crystal and score before
 
 **Play it:** https://ticking-crystal-arena.vercel.app
 
+
+![ticking-crystal-arena Architecture](docs/architecture.svg)
+
 ## The game
 
 You have a **timebomb strapped to your body**. A glowing crystal sits in a riveted chamber that you **rotate by pushing the flashing arrow pads** on the side walls — the crystal, players and gravity all turn with it. Carry the crystal into a **colored goal** to score.
